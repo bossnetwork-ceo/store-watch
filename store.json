@@ -3,9 +3,6 @@
   "heroTitle": "Time, well kept.",
   "heroText": "Six timepieces, chosen with care. Pay in USDT on BNB Smart Chain: your payment waits safely in escrow until your watch is on your wrist.",
   "support": {
-    "messenger": "",
-    "viber": "",
-    "email": "",
-    "hours": ""
+    "_comment": "Leave a field out to use the BOSS Network default (email, mobile, telegram, hours in src/lib/support.js); set it to \"\" to hide that channel. Optional: viber, messenger."
   }
 }

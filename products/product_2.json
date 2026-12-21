@@ -1,0 +1,15 @@
+{
+  "description": "A square-cased dress watch with a champagne dial, made for evenings out.",
+  "images": [
+    "product_2_0.png",
+    "product_2_1.jpg",
+    "product_2_2.jpg",
+    "product_2_3.jpg"
+  ],
+  "art": {
+    "dial": "#3b3224",
+    "accent": "#e1c27a",
+    "strap": "#1d1a17",
+    "style": "square"
+  }
+}

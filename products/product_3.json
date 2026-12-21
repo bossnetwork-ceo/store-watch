@@ -1,0 +1,10 @@
+{
+  "description": "Forest-green field watch with luminous markers and a canvas strap. Built to be worn hard.",
+  "images": [],
+  "art": {
+    "dial": "#1b2a20",
+    "accent": "#b9a77a",
+    "strap": "#3d3f2c",
+    "style": "round"
+  }
+}

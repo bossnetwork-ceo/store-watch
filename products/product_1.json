@@ -1,0 +1,13 @@
+{
+  "description": "Midnight-blue dial, brushed steel case and a supple leather strap. Quietly confident.",
+  "images": [
+    "product_1_0.png"
+  ],
+  "video": "https://www.youtube.com/watch?v=Mg66GIRPvMM",
+  "art": {
+    "dial": "#14233f",
+    "accent": "#c9ccd2",
+    "strap": "#3a2a1f",
+    "style": "round"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "description": "A 40 mm chronograph with a sunray black dial and gold-tone case. The everyday statement piece.",
+  "images": [
+    "product_0_0.jpg",
+    "product_0_1.jpg"
+  ],
+  "art": {
+    "dial": "#121216",
+    "accent": "#d6a957",
+    "strap": "#2b231d",
+    "style": "round"
+  }
+}

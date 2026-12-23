@@ -1,4 +1,4 @@
-import{d3 as y,cZ as $,c_ as l,cX as S,cY as x,dH as m,d6 as p,dd as f,d7 as h,dE as u,d2 as _,dI as E,dJ as C}from"./index-Q0S-1YGi.js";import{W as R}from"./index-CI1ntOPI.js";import{ReownAuthentication as v}from"./features-D3ATTqgf.js";const I=y`
+import{d3 as y,cZ as $,c_ as l,cX as S,cY as x,dH as m,d6 as p,dd as f,d7 as h,dE as u,d2 as _,dI as E,dJ as C}from"./index-BLPbfN7q.js";import{W as R}from"./index-Cr5GM76i.js";import{ReownAuthentication as v}from"./features-CD2u4lHz.js";const I=y`
   .email-sufixes {
     display: flex;
     flex-direction: row;

@@ -1,7 +1,11 @@
 {
-  "eyebrow": "BOSS Network · Watches",
-  "heroTitle": "Time, well kept.",
-  "heroText": "Six timepieces, chosen with care. Pay in USDT on BNB Smart Chain: your payment waits safely in escrow until your watch is on your wrist.",
+  "eyebrow": "BOSS Network · Market",
+  "heroTitle": "Good things, one market.",
+  "heroText": "Watches, coffee and more, chosen for the BOSS Network community. Pay in USDT on BNB Smart Chain: your payment waits safely in escrow until your order reaches you.",
+  "categories": [
+    "Watches",
+    "Coffee"
+  ],
   "support": {
     "_comment": "Leave a field out to use the BOSS Network default (email, mobile, telegram, hours in src/lib/support.js); set it to \"\" to hide that channel. Optional: viber, messenger."
   }
